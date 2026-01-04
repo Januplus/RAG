@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# RAG / ML artifacts
+*.pkl
+*.faiss
+*.bin
+*.db
+vector_store/
+data/
+embeddings/
+
+# OS
+.DS_Store
